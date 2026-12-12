@@ -1,4 +1,4 @@
-# AI Agents & SaaS || Full Stack Developer || API || IoT & Hardware || PCB designer
+# AI Agents & SaaS || Full Stack Developer || IoT & Hardware || PCB designer
 
 I am a Full-Stack Developer with 6 years of experience, and I have also been working on a wide range of electronics and embedded systems projects.
 
